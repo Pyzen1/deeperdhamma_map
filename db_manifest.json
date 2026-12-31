@@ -1,0 +1,16 @@
+{
+  "version": 1798750283,
+  "db_version": 3,
+  "db_file": "buddha_map.db.gz",
+  "content_sha256": "5de69ff0b325532a540b82f5f7b41a44ea7cc97c0ec03d3eeb997a3689c8533b",
+  "raw_sha256": "6b97ec808eb83f901ee3a4addae47f976bb425e5b873dc0daa102208e9aa4335",
+  "raw_bytes": 2617344,
+  "gz_bytes": 762380,
+  "places_count": 205,
+  "stops_count": 65,
+  "vassas_count": 45,
+  "suttas_count": 1874,
+  "sutta_settings_count": 1863,
+  "unique_suttas_count": 1860,
+  "built_at": 1798750283
+}
